@@ -1,5 +1,54 @@
-commit 820870f19853b0dfe8b74a78d18719650576e005
-Author: YazhiniGowrisankar <yazhinigowrisankar3@gmail.com>
-Date:   Mon Feb 9 14:45:50 2026 +0530
-
-    First Commit
+ 1  sudo su
+ 2  pwd
+ 3  ls
+ 4  ls -l
+ 5  history
+ 6  pwd
+ 7  mkdir dev
+ 8  ls
+ 9  ls
+10  ls -l
+11  ls -a
+12  ls -s
+13  rmdir dev
+14  ls
+15  cd dev
+16  pwd
+17  mkdir dev
+18  cd dev
+19  pwd
+20  ls
+21  cd ..
+22  cd home/
+23  cd dev
+24  touch new.txt
+25  vim new.txt
+26  history
+27  ls
+28  mkdir newdir
+29  cp new.txt newdir/
+30  ls
+31  ls newdir/
+32  cat new.txt
+33  cat newdir/new.txt
+34  history
+35  cd D:\Devops_kongu
+36  echo "# Devops Practical" >> README.md
+37  git init
+38  git add README.md
+39  git commit -m "first commit"
+40  git config --global user.email "yazhini@example.com"
+41  git config --global user.name "YazhiniGowrisankar"
+42  git branch -M main
+43  git remote add origin https://github.com/YazhiniGowrisankar/Devops_practical.git
+44  git push -u origin main
+45  touch day1.txt
+46  git add .
+47  git commit -m "created day1.txt"
+48  git push origin main
+49  echo "Day 1" >> day1.txt
+50  git add .
+51  git commit -m "updated day1 notes"
+52  git push
+53  git status
+54  history >> day1.txt
